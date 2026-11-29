@@ -10,6 +10,8 @@
 
 ## 更新日志
 
+**有线连接锁定**。在发送端的连接菜单手动选择「以太网」「USB」或「雷雳」，唤醒和重连时会等选中的链路恢复。需要无线回退时可切回「自动」。
+
 **2026-11-29 · 发送端手势更新**
 
 - 任意方向来回晃鼠标 **3 次**才切屏，每段指针在屏幕上移动至少 **3 厘米**。距离没有上限，速度不限，拖拽时不触发。
@@ -100,6 +102,8 @@
 - **Open windows on the extended display.** Enable this setting and grant Accessibility permission on the sender. Support depends on how the selected app handles its windows.
 
 ### Wired Ethernet is recommended
+
+To lock the connection, manually choose Ethernet, USB, or Thunderbolt in the sender’s link menu. After wake or a disconnect, the sender waits for the selected link. Choose Automatic to restore fallback.
 
 For steadier window dragging and scrolling, connect a USB‑C Gigabit Ethernet adapter to the MacBook and run a standard Cat 5e or Cat 6 Ethernet cable directly to the iMac. The MacBook can continue using Wi‑Fi for internet access.
 
