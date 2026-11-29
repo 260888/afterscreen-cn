@@ -6,7 +6,7 @@
 
 **简体中文 · [English](#english)**
 
-[更新日志](#更新日志) · [下载安装](#下载安装) · [功能介绍](#功能介绍) · [快速开始](#快速开始) · [源码与许可证](#源码与许可证)
+[更新日志](#更新日志) · [下载安装](#下载安装) · [网线直连与实测](#推荐用网线直连) · [功能介绍](#功能介绍) · [快速开始](#快速开始) · [源码与许可证](#源码与许可证)
 
 ## 更新日志
 
@@ -24,6 +24,24 @@
 | --- | --- | --- |
 | MacBook 或其他 Apple Silicon Mac（发送端） | macOS 14 及更新版本 | [下载发送端 ZIP](https://raw.githubusercontent.com/260888/afterscreen/downloads/Afterscreen-MacBook-Pro-Sender.zip) |
 | 充当显示器的 Intel iMac（接收端） | macOS Catalina 10.15 及更新版本 | [下载接收端 ZIP](https://raw.githubusercontent.com/260888/afterscreen/downloads/Afterscreen-Catalina-iMac-Receiver.zip) |
+
+## 推荐用网线直连
+
+想减少拖窗口或滚网页时的顿卡，建议优先用网线直连。MacBook Pro 接 **USB‑C 转千兆网口适配器**，用一根两头都是 RJ45 的 **Cat 5e 或 Cat 6 网线**连到 iMac 背面的网口。MacBook 的 Wi‑Fi 可以继续用来上网。
+
+![MacBook Pro 经 USB-C 千兆网口转接器和网线直连 iMac 的示意图](assets/ethernet-direct.png)
+
+### Wi‑Fi 和网线实测
+
+测试设备为 M5 Pro MacBook Pro 和 2013 年末 27 英寸 iMac。两条链路同时各测 30 次。
+
+| 网络往返延迟 | Wi‑Fi | 网线直连 |
+| --- | ---: | ---: |
+| 平均 | 24.7 ms | **1.6 ms** |
+| 最高 | 143.3 ms | **10.7 ms** |
+| 丢包 | 0 / 30 | 0 / 30 |
+
+这次网线协商在 **100 Mbps**，平均网络往返延迟仍低了约 **94%**。这些是 Ping 往返读数，屏幕上的操作延迟还包括采集、编码、解码与显示。通过 USB‑C 网口转接器连接时，软件有时会显示「USB」，画面仍可走网线。
 
 ## 功能介绍
 
@@ -80,6 +98,12 @@
 - **Monitor the connection.** The menu shows the link type, capture/send/display frame rates, and TCP round-trip time. Press **⌥⌘I** on the iMac to show the overlay.
 - **Move the pointer between screens.** In extended mode, shake the mouse back and forth **three times in any orientation**, with each leg covering **at least 3 cm of on-screen pointer travel**. There is no maximum distance. There is no speed requirement. Dragging does not trigger the gesture.
 - **Open windows on the extended display.** Enable this setting and grant Accessibility permission on the sender. Support depends on how the selected app handles its windows.
+
+### Wired Ethernet is recommended
+
+For steadier window dragging and scrolling, connect a USB‑C Gigabit Ethernet adapter to the MacBook and run a standard Cat 5e or Cat 6 Ethernet cable directly to the iMac. The MacBook can continue using Wi‑Fi for internet access.
+
+In a simultaneous 30-ping comparison between an M5 Pro MacBook Pro and a late-2013 27-inch iMac, Wi‑Fi averaged **24.7 ms** (maximum **143.3 ms**), while direct Ethernet averaged **1.6 ms** (maximum **10.7 ms**). Neither link dropped a packet. Ethernet negotiated at **100 Mbps** in this setup. These measurements cover network round-trip time; screen capture, encoding, decoding, and presentation add their own latency. See the [wiring diagram](#推荐用网线直连) above.
 
 ### Quick start
 
