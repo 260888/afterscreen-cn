@@ -24,8 +24,8 @@
 
 | 装在哪台电脑 | 系统要求 | 安装包 |
 | --- | --- | --- |
-| MacBook 或其他 Apple Silicon Mac（发送端） | macOS 14 及更新版本 | [下载发送端 ZIP](https://raw.githubusercontent.com/260888/afterscreen/downloads/Afterscreen-MacBook-Pro-Sender.zip) |
-| 充当显示器的 Intel iMac（接收端） | macOS Catalina 10.15 及更新版本 | [下载接收端 ZIP](https://raw.githubusercontent.com/260888/afterscreen/downloads/Afterscreen-Catalina-iMac-Receiver.zip) |
+| MacBook 或其他 Apple Silicon Mac（发送端） | macOS 14 及更新版本 | [下载发送端 ZIP](https://github.com/260888/afterscreen/releases/latest/download/Afterscreen-MacBook-Pro-Sender.zip) |
+| 充当显示器的 Intel iMac（接收端） | macOS Catalina 10.15 及更新版本 | [下载接收端 ZIP](https://github.com/260888/afterscreen/releases/latest/download/Afterscreen-Catalina-iMac-Receiver.zip) |
 
 ## 推荐用网线直连
 
@@ -90,8 +90,8 @@
 
 | App | System requirements | Download |
 | --- | --- | --- |
-| Sender for MacBook Pro and other Apple Silicon Macs | macOS 14 or later | [Download sender ZIP](https://raw.githubusercontent.com/260888/afterscreen/downloads/Afterscreen-MacBook-Pro-Sender.zip) |
-| Receiver for Intel iMac | macOS Catalina 10.15 or later | [Download receiver ZIP](https://raw.githubusercontent.com/260888/afterscreen/downloads/Afterscreen-Catalina-iMac-Receiver.zip) |
+| Sender for MacBook Pro and other Apple Silicon Macs | macOS 14 or later | [Download sender ZIP](https://github.com/260888/afterscreen/releases/latest/download/Afterscreen-MacBook-Pro-Sender.zip) |
+| Receiver for Intel iMac | macOS Catalina 10.15 or later | [Download receiver ZIP](https://github.com/260888/afterscreen/releases/latest/download/Afterscreen-Catalina-iMac-Receiver.zip) |
 
 ### What you can do
 
