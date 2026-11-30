@@ -1,6 +1,8 @@
 # Afterscreen CN · 中文社区版
 
-**把旧 iMac 变成 Apple Silicon Mac 的扩展屏。** 通过 Wi‑Fi 或有线网络连接，两台 Mac 各运行一个菜单栏 App。适合把闲置 iMac 用来放网页、文档或工具窗口。
+**旧 iMac 当 Mac 扩展屏。** Afterscreen CN 让装有 macOS Catalina 10.15 或更新版本的 Intel iMac，通过网线或 Wi‑Fi 成为 Apple Silicon MacBook 的第二块屏幕。可以用它放网页、文档和工具窗口。
+
+**Use an old iMac as a second display for your Mac.** Connect an Intel iMac to an Apple Silicon MacBook over Ethernet or Wi‑Fi.
 
 社区版由 **[@260888](https://github.com/260888)** 改进和维护，基于 [lakystars/afterscreen](https://github.com/lakystars/afterscreen)。
 
